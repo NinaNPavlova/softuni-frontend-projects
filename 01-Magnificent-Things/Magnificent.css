@@ -1,0 +1,49 @@
+body {
+    display: block;
+    flex: 600px;
+    background-color: rgb(156, 206, 243);
+}
+
+.Magnificent {
+    display: flex;
+    justify-content: space-between;
+}
+
+img {
+    width: 400px;
+    margin: 40px 20px;
+    border: 2px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.text {
+    margin: 100px 10px 100px 70px;
+}
+
+.text h2 {
+    font-size: 50px;
+    font: bold;
+}
+
+.text p {
+    font-size: 16px;
+    line-height: 2px;
+}
+
+.text button {
+    margin-top: 30px;
+    margin-left: 15px;
+    box-sizing: border-box;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: green;
+    color: white;
+}
+
+button:active {
+    background-color: black;
+    color: white;
+}
